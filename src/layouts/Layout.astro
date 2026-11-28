@@ -190,7 +190,7 @@ const siteWideEntityGraph = {
       <div class="max-w-[1536px] mx-auto px-4 sm:px-6 h-14 flex items-center justify-between">
         
         <!-- Logo & Brand Name -->
-        <a href={lang === 'en' ? '/' : `/${lang}`} class="flex items-center gap-2.5 group shrink-0">
+        <a href={lang === 'en' ? '/' : `/${lang}/`} class="flex items-center gap-2.5 group shrink-0">
           <img 
             src="/logo.svg" 
             alt="Class Schedule Logo" 
@@ -215,7 +215,7 @@ const siteWideEntityGraph = {
           <a href={`${langPrefix}/#templates-hub`} class="hover:text-zinc-900 dark:hover:text-white transition-colors">Templates Hub</a>
           <a href={`${langPrefix}/#portal-guides`} class="hover:text-zinc-900 dark:hover:text-white transition-colors">Portal Guides</a>
           <a href={`${langPrefix}/#faq`} class="hover:text-zinc-900 dark:hover:text-white transition-colors">FAQ</a>
-          <a href="/blog" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Articles</a>
+          <a href="/blog/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Articles</a>
         </nav>
 
         <!-- Right Actions: Responsive for Mobile, Tablet, Laptop, and Desktop -->
@@ -233,7 +233,7 @@ const siteWideEntityGraph = {
               <div class="absolute right-0 mt-1 w-44 rounded-xl border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#121215] shadow-lg p-1.5 z-50 flex flex-col gap-0.5 text-xs">
                 {SUPPORTED_LANGUAGES.map((item) => (
                   <a
-                    href={`${item.code === 'en' ? (cleanPath || '/') : `/${item.code}${cleanPath}`}`}
+                    href={`${item.code === 'en' ? (cleanPath || '/') : `/${item.code}${cleanPath || '/'}`}`}
                     onclick={`try { localStorage.setItem('preferred_lang', '${item.code}'); window.dispatchEvent(new CustomEvent('langchange', { detail: '${item.code}' })); } catch(e){}`}
                     class={`flex items-center justify-between px-2.5 py-1.5 rounded-lg transition-colors ${
                       item.code === lang 
@@ -254,7 +254,7 @@ const siteWideEntityGraph = {
 
           <!-- Launch Studio CTA -->
           <a
-            href={lang === 'en' ? '/app' : `/${lang}/app`}
+            href={lang === 'en' ? '/app/' : `/${lang}/app/`}
             class="h-8.5 px-3 rounded-lg bg-zinc-900 hover:bg-black text-white dark:bg-white dark:hover:bg-zinc-100 dark:text-zinc-950 text-xs font-semibold flex items-center gap-1.5 transition shadow-2xs"
           >
             <span class="hidden sm:inline">Launch Studio</span>
@@ -326,7 +326,7 @@ const siteWideEntityGraph = {
 
           <!-- Drawer Primary CTA -->
           <a
-            href={lang === 'en' ? '/app' : `/${lang}/app`}
+            href={lang === 'en' ? '/app/' : `/${lang}/app/`}
             class="w-full h-12 px-4 rounded-xl bg-zinc-950 hover:bg-black text-white dark:bg-white dark:hover:bg-zinc-100 dark:text-zinc-950 text-sm font-bold flex items-center justify-center gap-2 shadow-sm transition active:scale-[0.98]"
           >
             <span>Launch Schedule Studio</span>
@@ -335,7 +335,7 @@ const siteWideEntityGraph = {
 
           <!-- Page Links -->
           <nav class="flex flex-col space-y-1">
-            <a href={lang === 'en' ? '/app' : `/${lang}/app`} class="mobile-nav-link flex items-center justify-between py-2.5 px-3 rounded-lg text-sm font-semibold text-zinc-900 dark:text-white hover:bg-zinc-100 dark:hover:bg-zinc-855">
+            <a href={lang === 'en' ? '/app/' : `/${lang}/app/`} class="mobile-nav-link flex items-center justify-between py-2.5 px-3 rounded-lg text-sm font-semibold text-zinc-900 dark:text-white hover:bg-zinc-100 dark:hover:bg-zinc-855">
               <span>Schedule Studio</span>
               <span class="text-xs text-zinc-400">&rarr;</span>
             </a>
@@ -354,7 +354,7 @@ const siteWideEntityGraph = {
             <a href={`${langPrefix}/#faq`} class="mobile-nav-link flex items-center justify-between py-2.5 px-3 rounded-lg text-sm font-medium text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-850">
               <span>FAQ</span>
             </a>
-            <a href="/blog" class="mobile-nav-link flex items-center justify-between py-2.5 px-3 rounded-lg text-sm font-medium text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-850">
+            <a href="/blog/" class="mobile-nav-link flex items-center justify-between py-2.5 px-3 rounded-lg text-sm font-medium text-zinc-700 dark:text-zinc-300 hover:bg-zinc-100 dark:hover:bg-zinc-850">
               <span>Articles</span>
             </a>
           </nav>
@@ -365,7 +365,7 @@ const siteWideEntityGraph = {
             <div class="grid grid-cols-2 gap-1.5 text-xs">
               {SUPPORTED_LANGUAGES.map((item) => (
                 <a
-                  href={`${item.code === 'en' ? (cleanPath || '/') : `/${item.code}${cleanPath}`}`}
+                  href={`${item.code === 'en' ? (cleanPath || '/') : `/${item.code}${cleanPath || '/'}`}`}
                   onclick={`try { localStorage.setItem('preferred_lang', '${item.code}'); window.dispatchEvent(new CustomEvent('langchange', { detail: '${item.code}' })); } catch(e){}`}
                   class={`flex items-center gap-2 p-2.5 rounded-lg border transition ${
                     item.code === lang 
@@ -424,13 +424,13 @@ const siteWideEntityGraph = {
           <div class="space-y-2.5 text-xs">
             <h4 class="font-bold text-zinc-900 dark:text-white uppercase tracking-wider text-[11px] font-mono">Product &amp; Tools</h4>
             <ul class="space-y-2">
-              <li><a href="/app" class="hover:text-zinc-900 dark:hover:text-white transition-colors font-semibold text-zinc-800 dark:text-zinc-200">Schedule Studio</a></li>
-              <li><a href="/college-schedule-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors">College Schedule Maker</a></li>
-              <li><a href="/school-schedule-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors">School Schedule Maker</a></li>
-              <li><a href="/timetable-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors font-medium">Timetable Maker (Time Table)</a></li>
-              <li><a href="/block-schedule-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Block Schedule Maker</a></li>
-              <li><a href="/weekly-schedule-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Weekly Schedule Maker</a></li>
-              <li><a href="/class-schedule-template" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Printable &amp; Excel Templates</a></li>
+              <li><a href="/app/" class="hover:text-zinc-900 dark:hover:text-white transition-colors font-semibold text-zinc-800 dark:text-zinc-200">Schedule Studio</a></li>
+              <li><a href="/college-schedule-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">College Schedule Maker</a></li>
+              <li><a href="/school-schedule-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">School Schedule Maker</a></li>
+              <li><a href="/timetable-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors font-medium">Timetable Maker (Time Table)</a></li>
+              <li><a href="/block-schedule-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Block Schedule Maker</a></li>
+              <li><a href="/weekly-schedule-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Weekly Schedule Maker</a></li>
+              <li><a href="/class-schedule-template/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Printable &amp; Excel Templates</a></li>
             </ul>
           </div>
 
@@ -438,13 +438,13 @@ const siteWideEntityGraph = {
           <div class="space-y-2.5 text-xs">
             <h4 class="font-bold text-zinc-900 dark:text-white uppercase tracking-wider text-[11px] font-mono">Specialized Planners</h4>
             <ul class="space-y-2">
-              <li><a href="/nursing-school-schedule-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Nursing School Schedule</a></li>
-              <li><a href="/teacher-schedule-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Teacher &amp; Classroom Schedule</a></li>
-              <li><a href="/homeschool-schedule-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Homeschool Family Routine</a></li>
-              <li><a href="/work-and-class-schedule-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Work &amp; Class Schedule</a></li>
-              <li><a href="/study-schedule-maker" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Study &amp; Revision Planner</a></li>
-              <li><a href="/pcc-class-schedule" class="hover:text-zinc-900 dark:hover:text-white transition-colors">PCC Registration Guide</a></li>
-              <li><a href="/uf-class-schedule" class="hover:text-zinc-900 dark:hover:text-white transition-colors">UF Schedule (ONE.UF)</a></li>
+              <li><a href="/nursing-school-schedule-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Nursing School Schedule</a></li>
+              <li><a href="/teacher-schedule-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Teacher &amp; Classroom Schedule</a></li>
+              <li><a href="/homeschool-schedule-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Homeschool Family Routine</a></li>
+              <li><a href="/work-and-class-schedule-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Work &amp; Class Schedule</a></li>
+              <li><a href="/study-schedule-maker/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Study &amp; Revision Planner</a></li>
+              <li><a href="/pcc-class-schedule/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">PCC Registration Guide</a></li>
+              <li><a href="/uf-class-schedule/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">UF Schedule (ONE.UF)</a></li>
             </ul>
           </div>
 
@@ -452,10 +452,10 @@ const siteWideEntityGraph = {
           <div class="space-y-2.5 text-xs">
             <h4 class="font-bold text-zinc-900 dark:text-white uppercase tracking-wider text-[11px] font-mono">Company & Legal</h4>
             <ul class="space-y-2">
-              <li><a href="/about" class="hover:text-zinc-900 dark:hover:text-white transition-colors">About Us & Founder</a></li>
-              <li><a href="/contact" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Contact Support</a></li>
-              <li><a href="/privacy-policy" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Privacy Policy</a></li>
-              <li><a href="/terms-of-service" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Terms of Service</a></li>
+              <li><a href="/about/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">About Us & Founder</a></li>
+              <li><a href="/contact/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Contact Support</a></li>
+              <li><a href="/privacy-policy/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Privacy Policy</a></li>
+              <li><a href="/terms-of-service/" class="hover:text-zinc-900 dark:hover:text-white transition-colors">Terms of Service</a></li>
             </ul>
           </div>
         </div>

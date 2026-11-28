@@ -72,7 +72,7 @@ Adding useful tools shouldn't make software complicated to navigate. Nobody want
 
 That is why we introduced the **60-Second Studio Walkthrough**:
 
-- When you open [Schedule Studio](/app) for the first time, a clean visual guide highlights the key superpowers of the studio:
+- When you open [Schedule Studio](/app/) for the first time, a clean visual guide highlights the key superpowers of the studio:
   - **⚡ Fast Intake:** Add course codes, custom color tags, and meeting times in seconds.
   - **⚠️ Conflict Detection:** Overlaps instantly split into clear parallel lanes.
   - **⏳ Gap Optimization:** Monitor idle campus intervals in real time.
@@ -98,4 +98,4 @@ In an academic tech landscape dominated by subscription paywalls, forced logins,
 
 Do you have an idea that would make course planning even smoother? A unique timetable layout your university uses that you would like to see supported?
 
-Open [Schedule Studio](/app), tap the **Feedback** button in the header or toolbar, and let us know. We read every message, and your suggestions directly determine what we code next!
+Open [Schedule Studio](/app/), tap the **Feedback** button in the header or toolbar, and let us know. We read every message, and your suggestions directly determine what we code next!

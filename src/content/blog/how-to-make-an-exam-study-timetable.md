@@ -16,7 +16,7 @@ Cramming may occasionally help you scrape together a passing grade on a multiple
 
 Building an exam study timetable that *actually works* requires trading passive, unstructured re-reading for evidence-based cognitive retrieval protocols.
 
-In this guide, we walk you through the four-phase system to construct a high-yield exam revision timetable using our free [Study Schedule Maker](/study-schedule-maker).
+In this guide, we walk you through the four-phase system to construct a high-yield exam revision timetable using our free [Study Schedule Maker](/study-schedule-maker/).
 
 ---
 
@@ -76,7 +76,7 @@ During the final 48 hours before your exam, reading your Error Log is 10x more v
 
 ## 5. How to Map Your Exam Timetable in Schedule Studio
 
-1. Open **[Study Schedule Maker](/study-schedule-maker)** in your browser.
+1. Open **[Study Schedule Maker](/study-schedule-maker/)** in your browser.
 2. Toggle the timetable to **7-Day Mode** to include Saturday and Sunday revision windows.
 3. Add your non-negotiable fixed commitments (meals, sleep buffer, class lectures).
 4. Add your **90-minute Pomodoro study blocks**:
@@ -86,5 +86,5 @@ During the final 48 hours before your exam, reading your Error Log is 10x more v
 5. Check the studio's live metrics to ensure you are not scheduling more than 5 to 6 hours of high-focus study per day.
 6. Click **"Export Hub"** to download a high-contrast printable PDF or sync with Google Calendar for smartphone reminder chimes.
 
-Transform your exam preparation from a chaotic sprint into a calm, methodical victory. Use our free, private [Schedule Studio](/app) to build your study timetable today.
+Transform your exam preparation from a chaotic sprint into a calm, methodical victory. Use our free, private [Schedule Studio](/app/) to build your study timetable today.
 

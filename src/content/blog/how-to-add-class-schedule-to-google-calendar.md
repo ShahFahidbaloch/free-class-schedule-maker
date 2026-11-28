@@ -16,7 +16,7 @@ Manually entering four or five recurring courses—each with differing Monday/We
 
 The smarter, error-proof approach is to generate a standardized **iCalendar (.ics)** file and import your entire semester timetable into Google Calendar in a single operation. 
 
-Here is the complete, step-by-step workflow to export your timetable from [Free Class Schedule Maker](/app) and synchronize it with Google Calendar on desktop and mobile.
+Here is the complete, step-by-step workflow to export your timetable from [Free Class Schedule Maker](/app/) and synchronize it with Google Calendar on desktop and mobile.
 
 ---
 
@@ -38,7 +38,7 @@ When you import an `.ics` file, Google Calendar parses all these parameters inst
 
 Before downloading your calendar file, ensure your weekly course matrix is finalized:
 
-1. Open **[Schedule Studio](/app)** in your web browser. No account registration or login is required.
+1. Open **[Schedule Studio](/app/)** in your web browser. No account registration or login is required.
 2. Click the **"+ Add New Class"** button.
 3. Enter your course details:
    - **Course Code & Name:** e.g., `ECON 101 Principles of Microeconomics`
@@ -122,17 +122,17 @@ To ensure you are never late for a morning quiz or laboratory safety check, conf
 If you imported the calendar on your computer but your smartphone app is blank, open the Google Calendar app on your mobile device. Tap the three horizontal lines (hamburger menu) in the top-left corner, scroll to **Settings**, tap your account, locate your new academic calendar name, and ensure the **"Sync"** toggle is switched **ON**.
 
 ### What should I do if my schedule changes during Drop/Add week?
-If you swap a section on your university registrar portal, simply open **[Schedule Studio](/app)**, adjust the class time, and re-export a new `.ics` file. In Google Calendar Settings, delete your old academic sub-calendar and import the new `.ics` file into a fresh sub-calendar. The entire refresh takes less than 60 seconds.
+If you swap a section on your university registrar portal, simply open **[Schedule Studio](/app/)**, adjust the class time, and re-export a new `.ics` file. In Google Calendar Settings, delete your old academic sub-calendar and import the new `.ics` file into a fresh sub-calendar. The entire refresh takes less than 60 seconds.
 
 ---
 
 ## Summary Checklist
 
-- [x] Design your weekly timetable in [Schedule Studio](/app)
+- [x] Design your weekly timetable in [Schedule Studio](/app/)
 - [x] Export your `class_schedule.ics` file
 - [x] Create a dedicated "Semester Classes" calendar in Google Calendar
 - [x] Import your `.ics` file via Google Calendar Settings
 - [x] Set 15-minute campus departure alarms on your mobile device
 
-Building a balanced, conflict-free schedule is the foundation of academic success. Use our free, private [Schedule Studio](/app) to plan your upcoming semester and stay organized all year long.
+Building a balanced, conflict-free schedule is the foundation of academic success. Use our free, private [Schedule Studio](/app/) to plan your upcoming semester and stay organized all year long.
 

@@ -16,7 +16,7 @@ Take too few credits, and you risk falling behind your degree timeline, incurrin
 
 Understanding how university credit hours translate into real-world homework hours is the most vital skill in collegiate time management.
 
-In this guide, we break down the mathematics of college credits, evaluate the differences between 12, 15, and 18-credit semesters, and explain how to model your optimal semester workload using [Free Class Schedule Maker](/app).
+In this guide, we break down the mathematics of college credits, evaluate the differences between 12, 15, and 18-credit semesters, and explain how to model your optimal semester workload using [Free Class Schedule Maker](/app/).
 
 ---
 
@@ -101,8 +101,8 @@ Always verify your university's full-time enrollment policy. In the United State
 
 Rather than guessing how an 18-credit semester will feel, model it visually before registration begins:
 
-1. Open **[Free Class Schedule Maker](/app)** in your browser.
-2. Enter your courses, instructors, and credit counts.
+1. Open **[Free Class Schedule Maker](/app/)** in your browser.
+2. Enter your courses, instructors, and credit counts (or if you are in a clinical health program, start from our [Nursing School Schedule Maker](/nursing-school-schedule-maker/)).
 3. Observe the live **"Total Credits"** counter in the studio header as you add courses.
 4. Review the visual **"Idle Gaps"** counter. If your 16-credit load produces scattered 45-minute gaps throughout the week, adjust section times to consolidate open study intervals.
 5. Export your finished timetable to **Google Calendar** or print a physical PDF for your desk bulletin board.

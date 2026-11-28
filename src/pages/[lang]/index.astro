@@ -26,7 +26,7 @@ export function getStaticPaths() {
 
 const { lang } = Astro.params;
 const content = LOCALIZED_PAGES[lang] || LOCALIZED_PAGES.es;
-const appUrl = `/${lang}/app`;
+const appUrl = `/${lang}/app/`;
 
 const structuredSchema = {
   "@context": "https://schema.org",
@@ -72,7 +72,7 @@ const structuredSchema = {
           "@type": "ListItem",
           "position": 2,
           "name": "Schedule Studio",
-          "item": `https://freeclassschedule.com/${lang}/app`
+          "item": `https://freeclassschedule.com/${lang}/app/`
         }
       ]
     }

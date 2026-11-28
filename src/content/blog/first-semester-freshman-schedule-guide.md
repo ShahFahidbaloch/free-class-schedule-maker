@@ -16,7 +16,7 @@ Suddenly, you arrive at college orientation, and an academic advisor hands you a
 
 The autonomy is liberating, but it is also dangerous. Incoming freshmen frequently make predictable, avoidable scheduling mistakes during their first semester—mistakes that lead to sleep deprivation, missed classes, and disappointing first-term grades.
 
-In this operational guide, we walk you through the essential rules of architecting a successful first-semester freshman timetable using our free [College Schedule Maker](/college-schedule-maker).
+In this operational guide, we walk you through the essential rules of architecting a successful first-semester freshman timetable using our free [College Schedule Maker](/college-schedule-maker/).
 
 ---
 
@@ -74,7 +74,7 @@ In high school, passing from English to Chemistry took ninety seconds down a car
 Before registering for classes:
 1. **Pull up your campus map:** Identify the exact buildings where your lectures and recitations meet.
 2. **Measure walking times:** Registrar systems allow 10 to 15-minute passing windows between periods. If your biology lecture ends at 10:50 AM on South Campus and your philosophy discussion starts at 11:00 AM on North Campus, an 800-meter sprint across campus with a 20-pound backpack will make you chronically late.
-3. **Use Schedule Studio Location Tags:** In **[Schedule Studio](/app)**, type your building codes (e.g., `Smith Hall 102`) directly into the room field so you can spot physically impossible building transitions before registration begins.
+3. **Use Schedule Studio Location Tags:** In **[Schedule Studio](/app/)**, type your building codes (e.g., `Smith Hall 102`) directly into the room field so you can spot physically impossible building transitions before registration begins.
 
 ---
 
@@ -102,7 +102,7 @@ Here is a blueprint of an expertly balanced first-semester undergraduate schedul
 
 ## 5. How to Build Your Freshman Schedule in Schedule Studio
 
-1. Open **[Schedule Studio](/app)** in any web browser.
+1. Open **[Schedule Studio](/app/)** in any web browser.
 2. Click **"+ Add New Class"** and plug in your prospective course times from your institution's registration catalog.
 3. Review the **"Total Credits"** counter to ensure you stay between 14 and 16 credits.
 4. Click **"Export Hub"** to download your schedule as a smartphone lockscreen wallpaper or export an `.ICS` calendar file for Google Calendar.

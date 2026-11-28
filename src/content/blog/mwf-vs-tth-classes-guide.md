@@ -1,14 +1,37 @@
 ---
-title: "MWF vs TTh Classes: What They Mean and How to Plan Around Them"
-description: "Compare Monday/Wednesday/Friday (MWF) vs Tuesday/Thursday (TTh) college schedules. Learn cognitive pros and cons, study rhythms, and weekly balance tips."
+title: "MWF vs TTh Classes: Which College Schedule Is Better?"
+description: "MWF vs TTh compared: shorter 50-minute classes three days a week vs longer 75-minute lectures twice a week. Use our quick verdict table to pick the better schedule."
 publishDate: 2026-10-22
-updatedDate: 2026-11-06
+updatedDate: 2026-11-28
 author: "Shah Fahid"
 readTime: "7 min read"
 category: "Scheduling Strategy"
 ---
 
-# MWF vs TTh Classes: What They Mean and How to Plan Around Them
+# MWF vs TTh Classes: Which College Schedule Is Better?
+
+> **Quick Verdict:** **MWF** gives you shorter 50-minute classes with more frequent contact (3 days/week). **TTh** gives you longer 75-minute classes with fewer campus days (2 days/week).
+
+| Factor | MWF (Mon / Wed / Fri) | TTh / TR (Tue / Thu) |
+| :--- | :--- | :--- |
+| **Session Length** | Shorter classes (50 mins) | Longer classes (75 mins) |
+| **Weekly Campus Contact** | More frequent (3 days/week) | Fewer campus days (2 days/week) |
+| **Best For** | Math, STEM, languages, survey lectures | Seminars, discussions, design/code critiques |
+| **Biggest Risk** | Morning commute 3x/week | Fatigue from stacking 3–4 TTh classes in one day |
+
+### Choose MWF if…
+- You are taking calculus, chemistry, physics, or a foreign language where 3x/week repetition keeps formulas fresh.
+- You prefer shorter 50-minute attention sprints over sitting through 75-minute lectures.
+- You want lighter, evenly paced homework nights across the week.
+
+### Choose TTh if…
+- You commute long distances or work Monday/Wednesday/Friday and need fewer campus days.
+- You thrive in deep 75-minute seminars, case studies, or lab/studio critiques.
+- You can spread your workload so midterms do not all land on the same Thursday.
+
+Want to compare both layouts side-by-side? Build **Plan A (MWF-heavy)** and **Plan B (TTh-heavy)** in [Schedule Studio](/app/) or our [College Schedule Maker](/college-schedule-maker/).
+
+---
 
 When incoming university freshmen first open their college course registration catalog, one of the most immediate points of confusion is the ubiquitous shorthand: **MWF** and **TTh** (sometimes written as **TR**).
 
@@ -18,7 +41,7 @@ In secondary school, classes generally follow the exact same bell schedule from 
 
 Choosing how to balance your courses across these two tracks is one of the most consequential decisions you will make during semester registration. The distribution of your MWF and TTh courses directly dictates your daily cognitive stamina, your weekly homework deadlines, your study habits, and whether you have dedicated days available for internships or part-time employment.
 
-In this comprehensive guide, we analyze the architectural differences between MWF and TTh schedules, examine the cognitive science behind both cadences, and explain how to design an optimal timetable using [Free Class Schedule Maker](/app).
+In this comprehensive guide, we analyze the architectural differences between MWF and TTh schedules, examine the cognitive science behind both cadences, and explain how to design an optimal timetable using [Free Class Schedule Maker](/app/).
 
 ---
 
@@ -90,9 +113,9 @@ The golden rule of collegiate schedule architecture is **workload equilibrium**.
 
 ## 5. Visualizing Your Options in Schedule Studio
 
-Before your university enrollment window opens, use our free [College Schedule Maker](/college-schedule-maker) to simulate alternative scenarios:
+Before your university enrollment window opens, use our free [College Schedule Maker](/college-schedule-maker/) to simulate alternative scenarios:
 
-1. Open **[Schedule Studio](/app)** in your browser.
+1. Open **[Schedule Studio](/app/)** in your browser.
 2. Enter your prospective course catalog options.
 3. Build **Plan A (Balanced Hybrid)**: 3 MWF lectures and 2 TTh seminars.
 4. Build **Plan B (Compressed Focus)**: If your work schedule requires consolidated days.

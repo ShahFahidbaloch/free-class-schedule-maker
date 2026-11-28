@@ -158,7 +158,7 @@ export default function EmbedScheduleView() {
             </span>
           </div>
           <a
-            href="https://freeclassschedule.com/app"
+            href="https://freeclassschedule.com/app/"
             target="_blank"
             rel="noopener"
             className="text-xs font-semibold text-zinc-600 dark:text-zinc-400 hover:text-zinc-950 dark:hover:text-white flex items-center gap-1 transition"

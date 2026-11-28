@@ -47,7 +47,7 @@ const structuredSchema = {
       "@type": "WebApplication",
       "@id": "https://freeclassschedule.com/timetable-maker/#webapp",
       "name": "Online Timetable Maker",
-      "url": "https://freeclassschedule.com/timetable-maker",
+      "url": "https://freeclassschedule.com/timetable-maker/",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "All",
       "description": pageDescription,
@@ -83,7 +83,7 @@ const structuredSchema = {
           "@type": "ListItem",
           "position": 2,
           "name": "Timetable Maker",
-          "item": "https://freeclassschedule.com/timetable-maker"
+          "item": "https://freeclassschedule.com/timetable-maker/"
         }
       ]
     }
@@ -116,20 +116,20 @@ const structuredSchema = {
         Timetable Maker: Free Online Time Table Creator for Students &amp; Teachers
       </h1>
       <p class="text-base sm:text-lg text-zinc-600 dark:text-zinc-400 max-w-3xl leading-relaxed">
-        Whether you call it a timetable, time table, or class schedule, structuring your academic week should be effortless. Design 5-day or 6-day (Monday to Saturday) timetables, plan daily subject periods, eliminate clashes, and download printable PDFs in seconds.
+        Use this free online <strong>timetable maker</strong> (also searched as a <strong>time table maker</strong>) to organize 5-day or 6-day (Monday to Saturday) school periods, college lectures, and study blocks, spot clashes automatically, and print clean PDFs in seconds.
       </p>
 
       <!-- Primary Top CTA -->
       <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
         <a 
-          href="/app" 
+          href="/app/" 
           class="h-12 px-6 rounded-xl bg-zinc-950 hover:bg-black text-white dark:bg-white dark:hover:bg-zinc-100 dark:text-zinc-950 font-bold text-sm inline-flex items-center justify-center gap-2 shadow-sm transition active:scale-[0.98]"
         >
           <span>Open Timetable Studio</span>
           <ArrowRight class="w-4 h-4" />
         </a>
         <a 
-          href="/class-schedule-template" 
+          href="/class-schedule-template/" 
           class="h-12 px-5 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-50 dark:hover:bg-zinc-900 text-zinc-800 dark:text-zinc-200 font-semibold text-sm inline-flex items-center justify-center gap-2 transition"
         >
           <span>Printable Timetable Templates</span>
@@ -304,6 +304,57 @@ const structuredSchema = {
         </div>
       </section>
 
+      <!-- College Timetable Example -->
+      <section class="space-y-4">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">
+          Sample College Timetable Example (MWF + TTh Hybrid)
+        </h2>
+        <p class="font-medium text-zinc-900 dark:text-zinc-100">
+          Unlike period-based schools, college timetables mix Monday/Wednesday/Friday lectures, Tuesday/Thursday seminars, and weekly labs—plus dedicated blocks for <a href="/nursing-school-schedule-maker/" class="underline font-semibold">nursing clinicals</a> or studio practicals.
+        </p>
+        <div class="w-full overflow-x-auto not-prose">
+          <table class="w-full text-left text-xs sm:text-sm border-collapse rounded-2xl overflow-hidden border border-zinc-200 dark:border-zinc-800 bg-white dark:bg-[#121215]">
+            <thead class="bg-zinc-100/70 dark:bg-zinc-850/80 border-b border-zinc-200 dark:border-zinc-800 font-mono text-[11px] uppercase text-zinc-500">
+              <tr>
+                <th class="py-3 px-4">Course</th>
+                <th class="py-3 px-4">Days</th>
+                <th class="py-3 px-4">Time</th>
+                <th class="py-3 px-4">Format</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-zinc-100 dark:divide-zinc-800/60 font-sans">
+              <tr>
+                <td class="py-3 px-4 font-mono font-bold text-zinc-950 dark:text-white">MATH 201 — Calculus II</td>
+                <td class="py-3 px-4 font-semibold">MWF</td>
+                <td class="py-3 px-4 font-mono">09:00 – 09:50 AM</td>
+                <td class="py-3 px-4 text-zinc-500">50-min Lecture</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-mono font-bold text-zinc-950 dark:text-white">CS 220 — Data Structures</td>
+                <td class="py-3 px-4 font-semibold">MWF</td>
+                <td class="py-3 px-4 font-mono">10:00 – 10:50 AM</td>
+                <td class="py-3 px-4 text-zinc-500">50-min Lecture</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-mono font-bold text-zinc-950 dark:text-white">HIST 115 — World History</td>
+                <td class="py-3 px-4 font-semibold">TTh</td>
+                <td class="py-3 px-4 font-mono">10:30 – 11:45 AM</td>
+                <td class="py-3 px-4 text-zinc-500">75-min Seminar</td>
+              </tr>
+              <tr>
+                <td class="py-3 px-4 font-mono font-bold text-zinc-950 dark:text-white">BIO 110L — Biology Lab</td>
+                <td class="py-3 px-4 font-semibold">Wed</td>
+                <td class="py-3 px-4 font-mono">01:00 – 03:50 PM</td>
+                <td class="py-3 px-4 text-zinc-500">Afternoon Wet Lab</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400">
+          Want a printable copy? Start with our <a href="/class-schedule-template/" class="underline font-semibold text-zinc-900 dark:text-white">free printable timetable templates</a> or read our step-by-step guide on <a href="/blog/how-to-make-a-timetable-for-school-and-college/" class="underline font-semibold text-zinc-900 dark:text-white">how to make a timetable for school and college</a>.
+        </p>
+      </section>
+
       <!-- Connecting Other Specialized Tools -->
       <section class="space-y-4">
         <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-zinc-950 dark:text-white">
@@ -313,7 +364,9 @@ const structuredSchema = {
           Depending on your academic grade and institutional structure, explore our dedicated timetable modules:
         </p>
         <ul class="list-disc pl-5 space-y-2 text-xs sm:text-sm">
-          <li><strong>K-12 Schools:</strong> Visit our <a href="/school-schedule-maker/" class="text-zinc-900 dark:text-white font-semibold underline">School Schedule Maker</a> for standard bell periods, advisory blocks, and teacher planning schedules.</li>
+          <li><strong>K-12 Schools:</strong> Visit our <a href="/school-schedule-maker/" class="text-zinc-900 dark:text-white font-semibold underline">School Schedule Maker</a> for standard bell periods, advisory blocks, and daily school routines.</li>
+          <li><strong>Educators &amp; Co-Ops:</strong> Plan prep periods and classroom rotations with our <a href="/teacher-schedule-maker/" class="text-zinc-900 dark:text-white font-semibold underline">Teacher Schedule Maker</a>, or organize multi-student home routines with our <a href="/homeschool-schedule-maker/" class="text-zinc-900 dark:text-white font-semibold underline">Homeschool Schedule Maker</a>.</li>
+          <li><strong>Nursing &amp; Clinical Programs:</strong> Balance 12-hour clinical rotations, simulation labs, and lectures in our <a href="/nursing-school-schedule-maker/" class="text-zinc-900 dark:text-white font-semibold underline">Nursing School Schedule Maker</a>.</li>
           <li><strong>Revision &amp; Exams:</strong> Use our <a href="/study-schedule-maker/" class="text-zinc-900 dark:text-white font-semibold underline">Study Schedule Maker</a> for 90-minute ultradian cognitive blocks, spaced repetition routines, and exam preparation.</li>
           <li><strong>Printable Templates:</strong> Download customizable grid layouts in PDF, Excel, and phone wallpaper formats from our <a href="/class-schedule-template/" class="text-zinc-900 dark:text-white font-semibold underline">Class Schedule Template Hub</a>.</li>
           <li><strong>Higher Education:</strong> College and university students can optimize MWF vs TTh lecture loads with our <a href="/college-schedule-maker/" class="text-zinc-900 dark:text-white font-semibold underline">College Schedule Maker</a>.</li>
@@ -374,7 +427,7 @@ const structuredSchema = {
       </p>
       <div class="pt-2">
         <a 
-          href="/app" 
+          href="/app/" 
           class="h-12 px-6 rounded-xl bg-white text-zinc-950 hover:bg-zinc-100 dark:bg-zinc-950 dark:text-white dark:hover:bg-zinc-900 font-bold text-sm inline-flex items-center justify-center gap-2 transition shadow-sm"
         >
           <span>Open Timetable Studio Now &rarr;</span>

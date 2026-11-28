@@ -13,8 +13,8 @@ import {
   Compass 
 } from 'lucide-react';
 
-const pageTitle = "UF Class Schedule Maker — University of Florida & ONE.UF Planner";
-const pageDescription = "Build your UF class schedule for the University of Florida. Convert ONE.UF 11-period times, calculate Gainesville walking distances, and master Drop/Add week.";
+const pageTitle = "UF Class Schedule & ONE.UF Planner — Avoid Conflicts During Drop/Add";
+const pageDescription = "Plan your UF class schedule on ONE.UF, convert 11-period bell times, check Gainesville walking buffers, and avoid conflicts during Drop/Add week with conflict-free planning.";
 const pageKeywords = "uf class schedule, university of florida schedule, one.uf schedule maker, uf bell periods, one uf schedule planner, uf class schedule maker";
 
 const faqs = [
@@ -46,8 +46,8 @@ const structuredSchema = {
     {
       "@type": "WebApplication",
       "@id": "https://freeclassschedule.com/uf-class-schedule/#webapp",
-      "name": "UF Class Schedule Maker",
-      "url": "https://freeclassschedule.com/uf-class-schedule",
+      "name": "UF Class Schedule & ONE.UF Planner",
+      "url": "https://freeclassschedule.com/uf-class-schedule/",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "All",
       "description": pageDescription,
@@ -82,8 +82,8 @@ const structuredSchema = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "UF Class Schedule Maker",
-          "item": "https://freeclassschedule.com/uf-class-schedule"
+          "name": "UF Class Schedule & ONE.UF Planner",
+          "item": "https://freeclassschedule.com/uf-class-schedule/"
         }
       ]
     }
@@ -113,16 +113,16 @@ const structuredSchema = {
         <span>Gators Timetable Engineering &bull; ONE.UF Period System</span>
       </div>
       <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-zinc-950 dark:text-white leading-tight">
-        UF Class Schedule Maker: Convert ONE.UF Periods & Master Drop/Add Week
+        UF Class Schedule &amp; ONE.UF Planner: Avoid Conflicts During Drop/Add
       </h1>
       <p class="text-base sm:text-lg text-zinc-600 dark:text-zinc-400 max-w-3xl leading-relaxed">
-        University of Florida course registration can be tricky with its 11-period system and 2,000-acre Gainesville campus. Convert ONE.UF periods to clock times, verify walking buffers, and plan conflict-free schedules for free.
+        Building a UF class schedule on ONE.UF means translating UF's 11-period bell system into real clock times and crossing a 2,000-acre Gainesville campus in 15-minute passing windows. Use our conflict-free planner to test sections and swap classes safely during Drop/Add week.
       </p>
 
       <!-- Primary Top CTA -->
       <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
         <a 
-          href="/app" 
+          href="/app/" 
           class="h-12 px-6 rounded-xl bg-zinc-950 hover:bg-black text-white dark:bg-white dark:hover:bg-zinc-100 dark:text-zinc-950 font-bold text-sm inline-flex items-center justify-center gap-2 shadow-sm transition active:scale-[0.98]"
         >
           <span>Open Schedule Studio</span>
@@ -136,6 +136,37 @@ const structuredSchema = {
         </a>
       </div>
     </header>
+
+    <!-- UF Drop/Add Planning Checklist -->
+    <section class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#121215] border border-zinc-200 dark:border-zinc-800 space-y-4 shadow-xs">
+      <div class="space-y-1">
+        <span class="text-xs font-mono uppercase tracking-wider text-zinc-500">ONE.UF &amp; Drop/Add Checklist</span>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">
+          4-Step UF Planning Checklist Before Drop/Add Ends
+        </h2>
+      </div>
+      <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-zinc-700 dark:text-zinc-300">
+        <li class="p-3.5 rounded-2xl bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/80 dark:border-zinc-800 flex items-start gap-2.5">
+          <CheckCircle2 class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+          <span><strong>Check ONE.UF Sections:</strong> Note the exact period numbers and section codes for both lectures and labs.</span>
+        </li>
+        <li class="p-3.5 rounded-2xl bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/80 dark:border-zinc-800 flex items-start gap-2.5">
+          <CheckCircle2 class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+          <span><strong>Note Period Clock Times:</strong> Convert Periods 1–11 (and E1–E3) into real start/end minutes using the chart below.</span>
+        </li>
+        <li class="p-3.5 rounded-2xl bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/80 dark:border-zinc-800 flex items-start gap-2.5">
+          <CheckCircle2 class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+          <span><strong>Leave Gainesville Walking Time:</strong> Check building distances (e.g. Turlington to Engineering) for 15-minute gaps.</span>
+        </li>
+        <li class="p-3.5 rounded-2xl bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200/80 dark:border-zinc-800 flex items-start gap-2.5">
+          <CheckCircle2 class="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+          <span><strong>Test Conflicts in Studio:</strong> Map backup sections in <a href="/app/" class="underline font-semibold text-zinc-950 dark:text-white">Schedule Studio</a> before Drop/Add closes.</span>
+        </li>
+      </ul>
+      <p class="text-xs text-zinc-500 pt-1">
+        Helpful reads: <a href="/blog/how-to-read-course-catalog-and-crn/" class="underline font-semibold text-zinc-800 dark:text-zinc-200">How to Read Course Codes &amp; CRNs</a> &bull; <a href="/college-schedule-maker/" class="underline font-semibold text-zinc-800 dark:text-zinc-200">College Schedule Maker</a>.
+      </p>
+    </section>
 
     <!-- ONE.UF Official 11-Period Conversion Matrix -->
     <section id="uf-period-chart" class="p-6 sm:p-8 rounded-3xl bg-zinc-900 text-white dark:bg-zinc-900/90 border border-zinc-800 space-y-6">
@@ -342,26 +373,26 @@ const structuredSchema = {
     <section class="p-6 sm:p-8 rounded-3xl bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200 dark:border-zinc-800 space-y-4">
       <h3 class="text-base font-bold text-zinc-950 dark:text-white">Explore Related Student Tools</h3>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
-        <a href="/college-schedule-maker" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
+        <a href="/college-schedule-maker/" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
           <span class="font-medium">College Schedule Maker</span>
           <span>&rarr;</span>
         </a>
-        <a href="/pcc-class-schedule" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
+        <a href="/pcc-class-schedule/" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
           <span class="font-medium">PCC Schedule Planner</span>
           <span>&rarr;</span>
         </a>
-        <a href="/class-schedule-template" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
+        <a href="/class-schedule-template/" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
           <span class="font-medium">Printable Schedule Hub</span>
           <span>&rarr;</span>
         </a>
       </div>
       <div class="pt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-zinc-500">
         <span>From our Academic Editorial:</span>
-        <a href="/blog/mwf-vs-tth-classes-guide" class="hover:underline text-zinc-700 dark:text-zinc-300">MWF vs TTh Lecture Breakdown</a>
+        <a href="/blog/mwf-vs-tth-classes-guide/" class="hover:underline text-zinc-700 dark:text-zinc-300">MWF vs TTh Lecture Breakdown</a>
         <span>&bull;</span>
-        <a href="/blog/how-to-read-course-catalog-and-crn" class="hover:underline text-zinc-700 dark:text-zinc-300">Understanding Course Numbers</a>
+        <a href="/blog/how-to-read-course-catalog-and-crn/" class="hover:underline text-zinc-700 dark:text-zinc-300">Understanding Course Numbers</a>
         <span>&bull;</span>
-        <a href="/study-schedule-maker" class="hover:underline text-zinc-700 dark:text-zinc-300">Study Schedule Planner</a>
+        <a href="/study-schedule-maker/" class="hover:underline text-zinc-700 dark:text-zinc-300">Study Schedule Planner</a>
       </div>
     </section>
 
@@ -375,7 +406,7 @@ const structuredSchema = {
       </p>
       <div class="pt-2">
         <a 
-          href="/app" 
+          href="/app/" 
           class="h-12 px-8 rounded-xl bg-white hover:bg-zinc-100 text-zinc-950 dark:bg-zinc-950 dark:hover:bg-black dark:text-white font-bold text-sm inline-flex items-center gap-2 transition active:scale-[0.98]"
         >
           <span>Open Schedule Studio</span>

@@ -16,7 +16,7 @@ For decades, this rapid 7-period model was the universal standard in secondary e
 
 Whether you are a student encountering an alternating block schedule for the first time or an educator adapting your lesson plans for extended periods, understanding how block schedules work is essential to your academic success.
 
-In this guide, we break down the operational mechanics of A/B block schedules, evaluate the pros and cons for students and teachers, and show you how to organize alternating days using our free [Block Schedule Maker](/block-schedule-maker).
+In this guide, we break down the operational mechanics of A/B block schedules, evaluate the pros and cons for students and teachers, and show you how to organize alternating days using our free [Block Schedule Maker](/block-schedule-maker/).
 
 ---
 
@@ -92,14 +92,14 @@ Lecturing for 90 minutes straight without student engagement is a guaranteed rec
 
 ## 5. How to Map Your A/B Block Schedule in Schedule Studio
 
-Organizing your alternating schedule is simple with our free [Block Schedule Maker](/block-schedule-maker):
+Organizing your alternating schedule is simple with our free [Block Schedule Maker](/block-schedule-maker/):
 
-1. Open **[Schedule Studio](/app)** in your browser.
+1. Open **[Schedule Studio](/app/)** in your browser.
 2. Add your **Day A courses** (Periods 1, 3, 5, 7) and assign them to **Monday and Wednesday**.
 3. Add your **Day B courses** (Periods 2, 4, 6, 8) and assign them to **Tuesday and Thursday**.
 4. Set your standard **90-minute time intervals** (e.g., 08:30 AM to 10:00 AM).
 5. Add your lunch period to verify clear separation between morning and afternoon blocks.
 6. Click **"Export Hub"** to download a customized smartphone wallpaper or printable PDF.
 
-Whether your school operates on an A/B block, a 4x4 schedule, or a hybrid rotation, deliberate planning is the key to thriving. Use our free, private [Schedule Studio](/app) to build your perfect timetable today.
+Whether your school operates on an A/B block, a 4x4 schedule, or a hybrid rotation, deliberate planning is the key to thriving. Use our free, private [Schedule Studio](/app/) to build your perfect timetable today.
 

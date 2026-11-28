@@ -13,8 +13,8 @@ import {
   GraduationCap 
 } from 'lucide-react';
 
-const pageTitle = "PCC Class Schedule Maker — Pasadena & Portland Community College";
-const pageDescription = "Plan your PCC class schedule for Pasadena City College and Portland Community College. Master 5-digit CRNs, multi-campus transit, and transfer degrees.";
+const pageTitle = "PCC Class Schedule & Schedule of Classes Guide — Build Your Timetable";
+const pageDescription = "Understand the PCC schedule of classes, compare 5-digit CRNs for MyPCC and LancerPoint sections, and build a conflict-free PCC class schedule timetable in Schedule Studio.";
 const pageKeywords = "pcc class schedule, pasadena city college schedule, portland community college schedule, pcc crn planner, mypcc schedule, lancerpoint schedule";
 
 const faqs = [
@@ -46,8 +46,8 @@ const structuredSchema = {
     {
       "@type": "WebApplication",
       "@id": "https://freeclassschedule.com/pcc-class-schedule/#webapp",
-      "name": "PCC Class Schedule Maker",
-      "url": "https://freeclassschedule.com/pcc-class-schedule",
+      "name": "PCC Class Schedule & Schedule of Classes Guide",
+      "url": "https://freeclassschedule.com/pcc-class-schedule/",
       "applicationCategory": "EducationalApplication",
       "operatingSystem": "All",
       "description": pageDescription,
@@ -82,8 +82,8 @@ const structuredSchema = {
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "PCC Class Schedule Maker",
-          "item": "https://freeclassschedule.com/pcc-class-schedule"
+          "name": "PCC Class Schedule & Schedule of Classes Guide",
+          "item": "https://freeclassschedule.com/pcc-class-schedule/"
         }
       ]
     }
@@ -113,29 +113,104 @@ const structuredSchema = {
         <span>Community College Focus &bull; Pasadena (CA) & Portland (OR)</span>
       </div>
       <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-zinc-950 dark:text-white leading-tight">
-        PCC Class Schedule Maker: Master CRNs, Multi-Campus Transit & Transfer Goals
+        PCC Class Schedule &amp; Schedule of Classes Guide
       </h1>
       <p class="text-base sm:text-lg text-zinc-600 dark:text-zinc-400 max-w-3xl leading-relaxed">
-        Building your PCC class schedule requires balancing 5-digit Course Reference Numbers, priority registration appointments, commuter traffic, and transfer degree requirements. Plan your perfect semester for free.
+        The PCC schedule of classes is the official term directory where each open class meeting is listed with a unique 5-digit Course Reference Number (CRN). Sections and CRNs come directly from <strong>LancerPoint</strong> (Pasadena City College, California) or <strong>MyPCC</strong> (Portland Community College, Oregon)—both PCC campuses are covered here. Copy your preferred section times and CRNs into Schedule Studio to check for overlaps and turn them into a conflict-free weekly timetable before registration opens.
       </p>
 
       <!-- Primary Top CTA -->
       <div class="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
         <a 
-          href="/app" 
+          href="/app/" 
           class="h-12 px-6 rounded-xl bg-zinc-950 hover:bg-black text-white dark:bg-white dark:hover:bg-zinc-100 dark:text-zinc-950 font-bold text-sm inline-flex items-center justify-center gap-2 shadow-sm transition active:scale-[0.98]"
         >
           <span>Open Schedule Studio</span>
           <ArrowRight class="w-4 h-4" />
         </a>
         <a 
-          href="/blog/how-to-read-course-catalog-and-crn" 
+          href="/blog/pcc-schedule-of-classes-crn-guide/" 
           class="h-12 px-5 rounded-xl border border-zinc-200 dark:border-zinc-800 hover:bg-zinc-50 dark:hover:bg-zinc-900 text-zinc-800 dark:text-zinc-200 font-semibold text-sm inline-flex items-center justify-center gap-2 transition"
         >
-          <span>CRN & Catalog Guide</span>
+          <span>PCC CRN &amp; Sections Guide</span>
         </a>
       </div>
     </header>
+
+    <!-- How to read a PCC schedule of classes -->
+    <section class="p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#121215] border border-zinc-200 dark:border-zinc-800 space-y-5 shadow-xs">
+      <div class="space-y-2">
+        <span class="text-xs font-mono uppercase tracking-wider text-zinc-500">Fictional Example &bull; Pasadena &amp; Portland Formats</span>
+        <h2 class="text-xl sm:text-2xl font-bold tracking-tight text-zinc-950 dark:text-white">
+          How to read a PCC schedule of classes
+        </h2>
+        <p class="text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          Note: Both <strong>Pasadena City College</strong> (CA, LancerPoint) and <strong>Portland Community College</strong> (OR, MyPCC) publish their term schedules by Course Code, 5-digit CRN, Days, Time, Campus/Room, and Instructor. Always confirm which PCC institution you attend before entering CRNs.
+        </p>
+      </div>
+
+      <div class="overflow-x-auto pb-1">
+        <table class="w-full text-left text-xs sm:text-sm border-collapse rounded-xl overflow-hidden border border-zinc-200 dark:border-zinc-800">
+          <thead class="bg-zinc-100 dark:bg-zinc-800/80 text-zinc-900 dark:text-white font-bold">
+            <tr>
+              <th class="p-3 border-b border-zinc-200 dark:border-zinc-700">Course</th>
+              <th class="p-3 border-b border-zinc-200 dark:border-zinc-700">CRN (Fictional)</th>
+              <th class="p-3 border-b border-zinc-200 dark:border-zinc-700">Days</th>
+              <th class="p-3 border-b border-zinc-200 dark:border-zinc-700">Time</th>
+              <th class="p-3 border-b border-zinc-200 dark:border-zinc-700">Campus / Room</th>
+              <th class="p-3 border-b border-zinc-200 dark:border-zinc-700">Instructor</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-200 dark:divide-zinc-800 text-zinc-700 dark:text-zinc-300">
+            <tr class="bg-white dark:bg-[#121215]">
+              <td class="p-3 font-mono font-bold text-zinc-950 dark:text-white">WR 121Z</td>
+              <td class="p-3 font-mono">41802</td>
+              <td class="p-3">MW</td>
+              <td class="p-3">09:00 AM – 10:50 AM</td>
+              <td class="p-3">Sylvania CC 214</td>
+              <td class="p-3">R. Alvarez</td>
+            </tr>
+            <tr class="bg-zinc-50/50 dark:bg-zinc-900/30">
+              <td class="p-3 font-mono font-bold text-zinc-950 dark:text-white">MTH 111Z</td>
+              <td class="p-3 font-mono">42915</td>
+              <td class="p-3">TTh</td>
+              <td class="p-3">10:00 AM – 11:50 AM</td>
+              <td class="p-3">Cascade CH 108</td>
+              <td class="p-3">D. Patel</td>
+            </tr>
+            <tr class="bg-white dark:bg-[#121215]">
+              <td class="p-3 font-mono font-bold text-zinc-950 dark:text-white">CHEM 001A</td>
+              <td class="p-3 font-mono">30541</td>
+              <td class="p-3">MW</td>
+              <td class="p-3">01:00 PM – 02:25 PM</td>
+              <td class="p-3">Pasadena SV 24</td>
+              <td class="p-3">M. Chen</td>
+            </tr>
+            <tr class="bg-zinc-50/50 dark:bg-zinc-900/30">
+              <td class="p-3 font-mono font-bold text-zinc-950 dark:text-white">CHEM 001A Lab</td>
+              <td class="p-3 font-mono">30542</td>
+              <td class="p-3">F</td>
+              <td class="p-3">09:00 AM – 12:10 PM</td>
+              <td class="p-3">Pasadena SV 112</td>
+              <td class="p-3">M. Chen</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pt-1 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+        <p class="text-xs text-zinc-500">
+          Need more help decoding sections? Read our <a href="/blog/how-to-read-course-catalog-and-crn/" class="underline font-semibold text-zinc-800 dark:text-zinc-200">CRN &amp; Course Catalog Guide</a> or <a href="/college-schedule-maker/" class="underline font-semibold text-zinc-800 dark:text-zinc-200">College Schedule Maker</a>.
+        </p>
+        <a 
+          href="/app/" 
+          class="h-10 px-5 rounded-xl bg-zinc-950 hover:bg-black text-white dark:bg-white dark:hover:bg-zinc-100 dark:text-zinc-950 font-bold text-xs inline-flex items-center justify-center gap-2 shadow-xs transition shrink-0"
+        >
+          <span>Test These Sections in Studio</span>
+          <ArrowRight class="w-3.5 h-3.5" />
+        </a>
+      </div>
+    </section>
 
     <!-- Campus Comparison Cards -->
     <section class="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2">
@@ -321,26 +396,28 @@ const structuredSchema = {
     <section class="p-6 sm:p-8 rounded-3xl bg-zinc-50 dark:bg-zinc-900/50 border border-zinc-200 dark:border-zinc-800 space-y-4">
       <h3 class="text-base font-bold text-zinc-950 dark:text-white">Related Academic Planning Tools</h3>
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs sm:text-sm">
-        <a href="/college-schedule-maker" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
+        <a href="/college-schedule-maker/" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
           <span class="font-medium">College Schedule Maker</span>
           <span>&rarr;</span>
         </a>
-        <a href="/uf-class-schedule" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
+        <a href="/uf-class-schedule/" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
           <span class="font-medium">UF Schedule Planner</span>
           <span>&rarr;</span>
         </a>
-        <a href="/class-schedule-template" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
+        <a href="/class-schedule-template/" class="p-3 rounded-xl bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 hover:border-zinc-400 dark:hover:border-zinc-600 transition flex items-center justify-between">
           <span class="font-medium">Printable Schedule Hub</span>
           <span>&rarr;</span>
         </a>
       </div>
       <div class="pt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-zinc-500">
         <span>Curated Educational Guides:</span>
-        <a href="/blog/how-to-read-course-catalog-and-crn" class="hover:underline text-zinc-700 dark:text-zinc-300">How to Read CRN Numbers</a>
+        <a href="/blog/pcc-schedule-of-classes-crn-guide/" class="hover:underline text-zinc-700 dark:text-zinc-300">PCC Schedule of Classes CRN Guide</a>
         <span>&bull;</span>
-        <a href="/blog/how-many-credits-per-semester" class="hover:underline text-zinc-700 dark:text-zinc-300">Community College Credit Workloads</a>
+        <a href="/blog/how-to-read-course-catalog-and-crn/" class="hover:underline text-zinc-700 dark:text-zinc-300">How to Read CRN Numbers</a>
         <span>&bull;</span>
-        <a href="/study-schedule-maker" class="hover:underline text-zinc-700 dark:text-zinc-300">Study Schedule Planner</a>
+        <a href="/blog/how-many-credits-per-semester/" class="hover:underline text-zinc-700 dark:text-zinc-300">Community College Credit Workloads</a>
+        <span>&bull;</span>
+        <a href="/study-schedule-maker/" class="hover:underline text-zinc-700 dark:text-zinc-300">Study Schedule Planner</a>
       </div>
     </section>
 
@@ -354,7 +431,7 @@ const structuredSchema = {
       </p>
       <div class="pt-2">
         <a 
-          href="/app" 
+          href="/app/" 
           class="h-12 px-8 rounded-xl bg-white hover:bg-zinc-100 text-zinc-950 dark:bg-zinc-950 dark:hover:bg-black dark:text-white font-bold text-sm inline-flex items-center gap-2 transition active:scale-[0.98]"
         >
           <span>Open Schedule Studio</span>
