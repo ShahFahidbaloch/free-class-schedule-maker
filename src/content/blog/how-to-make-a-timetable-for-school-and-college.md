@@ -71,6 +71,24 @@ Once your classes and study blocks are arranged in [Schedule Studio](/app/):
 
 ---
 
+## Five Common Timetable Mistakes (and How to Fix Them)
+
+Even motivated students abandon a brand-new timetable within two weeks if the layout ignores real-world constraints. Watch out for these five pitfalls:
+
+1. **Scheduling Zero Buffer Between Back-to-Back Classes:** Leaving zero minutes between a campus building on one side of school and a lab across campus guarantees late arrivals. Always verify physical walking or commute times before locking in adjacent blocks.
+2. **Cramming Every Free Hour with Study Blocks:** A timetable with 100% of waking hours colored in looks impressive on Sunday night and causes burnout by Thursday. Leave at least one open recovery window each afternoon for errands, exercise, or spillover work.
+3. **Treating Every Subject the Same:** Quantitative subjects like calculus, physics, and programming require active problem-solving when your focus is sharpest. Save passive tasks—organizing notes, formatting bibliographies, or reviewing flashcards—for lower-energy late-afternoon slots.
+4. **Ignoring Weekend Revision or Part-Time Work:** If you work a Saturday shift or reserve Sunday evening for weekly planning, put those blocks on your timetable using **7D** mode so your weekday workload stays realistic.
+5. **Never Updating the Timetable After Week 2:** Syllabi, lab times, and club meetings shift during the first two weeks of term. Spend five minutes after Drop/Add ends updating your saved timetable in Schedule Studio and re-exporting your printable PDF or phone calendar.
+
+---
+
+## Adapting Your Timetable for Midterm & Final Exam Weeks
+
+When regular lectures pause or exam dates cluster together, duplicate your regular week into **Plan B** inside Schedule Studio. Keep confirmed exam times as fixed anchors, convert cancelled lecture hours into targeted 90-minute revision blocks, and color-code each subject so you can see at a glance whether one exam is crowding out preparation time for another.
+
+---
+
 ## Frequently Asked Questions
 
 ### 1. What is the fastest way to make a timetable online for free?

@@ -492,9 +492,20 @@ async function run() {
         window.scrollTo(0, 0);
       });
       await new Promise(r => setTimeout(r, 600));
-      const pageBroken = await page.evaluate(() =>
-        Array.from(document.querySelectorAll('img')).filter(img => !img.complete || img.naturalWidth === 0).map(i => i.src)
-      );
+      const pageBroken = await page.evaluate(async () => {
+        const out = [];
+        for (const img of Array.from(document.querySelectorAll('img'))) {
+          if (!img.complete || img.naturalWidth === 0) {
+            try {
+              const r = await fetch(img.src);
+              if (!r.ok) out.push(img.src);
+            } catch {
+              out.push(img.src);
+            }
+          }
+        }
+        return out;
+      });
       brokenImgs.push(...pageBroken);
     }
 

@@ -69,6 +69,19 @@ You can also compare this layout against general semester planning strategies in
 
 ---
 
+## Managing Rotating Clinical Shifts and Mid-Semester Changes
+
+Unlike standard lecture courses that stay locked into the same classroom from Week 1 to Week 15, nursing clinical placements often rotate mid-semester. You might spend the first seven weeks on a Medical-Surgical floor every Tuesday, then switch to Obstetrics, Pediatrics, or Community Health on Thursday for the second half of the term.
+
+When your clinical day shifts mid-semester, avoid rebuilding your entire timetable from scratch:
+
+1. **Keep Separate Plans in Schedule Studio:** Save your first-half rotation in **Plan A** and your second-half rotation in **Plan B** before the term starts. Switching tabs lets you preview the upcoming transition in seconds.
+2. **Audit Travel & Parking Buffers Early:** A pediatric clinic or outpatient site can be 25 minutes farther than your primary teaching hospital. Update the location tag on your clinical block as soon as your site assignment arrives so you know your true wake-up time.
+3. **Rebalance Study Blocks Around New Shift Days:** If your clinical moves from Tuesday to Thursday, shift your heavy recovery and care-plan writing window from Wednesday/Thursday to Friday/Saturday so you never stack a major pharmacology study session onto a post-clinical morning.
+4. **Re-Export Your `.ics` Calendar:** Whenever a clinical day changes, download a fresh `.ics` file from Export Hub and replace the old shift events so your phone alarms stay accurate.
+
+---
+
 ## Frequently Asked Questions
 
 ### 1. Why should clinical rotations always be scheduled before lectures?
