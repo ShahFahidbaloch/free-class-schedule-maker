@@ -70,5 +70,5 @@ Prefrontal cortex stamina and working memory capacity peak between 8:30 AM and 1
 Three-hour chemistry or physics laboratories induce severe physical and cognitive fatigue. Never position a high-stakes exam or graded problem-solving seminar within 60 minutes of a three-hour laboratory exit.
 
 ### Rule 4: Compute Non-Clashing Combinations Systematically
-Do not manually guess and check section permutations on paper. Use the automated section permutation solver to evaluate all cross-section options and automatically identify the schedule with minimal aggregate idle minutes.
+Do not manually guess and check section permutations on paper. Use the automated section permutation solver to evaluate all cross-section options and automatically identify the schedule with minimal aggregate idle minutes. If you are preparing your upcoming term after winter break, pair these rules with our [New Year class schedule guide](/blog/new-year-class-schedule-guide/) to compare Plan A, Plan B, and Plan C before registration opens.
 
