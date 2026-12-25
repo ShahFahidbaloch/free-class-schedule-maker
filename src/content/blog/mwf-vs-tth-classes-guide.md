@@ -44,7 +44,7 @@ In secondary school, classes generally follow the exact same bell schedule from 
 
 Choosing how to balance your courses across these two tracks is one of the most consequential decisions you will make during semester registration. The distribution of your MWF and TTh courses directly dictates your daily cognitive stamina, your weekly homework deadlines, your study habits, and whether you have dedicated days available for internships or part-time employment.
 
-In this comprehensive guide, we analyze the architectural differences between MWF and TTh schedules, examine the cognitive science behind both cadences, and explain how to design an optimal timetable using [Free Class Schedule Maker](/app).
+In this comprehensive guide, we analyze the architectural differences between MWF and TTh schedules, examine the cognitive science behind both cadences, and explain how to design an optimal timetable using [Free Class Schedule Maker](/app/).
 
 ---
 
@@ -116,9 +116,9 @@ The golden rule of collegiate schedule architecture is **workload equilibrium**.
 
 ## 5. Visualizing Your Options in Schedule Studio
 
-Before your university enrollment window opens, use our free [College Schedule Maker](/college-schedule-maker) to simulate alternative scenarios:
+Before your university enrollment window opens, use our free [College Schedule Maker](/college-schedule-maker/) to simulate alternative scenarios:
 
-1. Open **[Schedule Studio](/app)** in your browser.
+1. Open **[Schedule Studio](/app/)** in your browser.
 2. Enter your prospective course catalog options.
 3. Build **Plan A (Balanced Hybrid)**: 3 MWF lectures and 2 TTh seminars.
 4. Build **Plan B (Compressed Focus)**: If your work schedule requires consolidated days.
